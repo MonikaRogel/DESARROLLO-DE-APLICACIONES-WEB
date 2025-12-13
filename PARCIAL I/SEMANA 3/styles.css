@@ -1,4 +1,4 @@
-/* ===== RESET Y CONFIGURACIÓN ===== */
+/* ===== CSS ===== */
 * {
     margin: 0;
     padding: 0;
@@ -239,7 +239,7 @@ body {
 }
 
 .image-wrapper img {
-    width: 400px;   /* ajusta el ancho */
+    width: 290px;   /* ajusta el ancho */
     height: auto;   /* mantiene proporción */
     display: block; /* evita espacios extra */
     margin: 0 auto; /* centra la imagen */
