@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio estudiantil demostrando dominio de HTML5 semántico">
+    <meta name="keywords" content="HTML5, semántica, desarrollo web, Monica Rogel">
+    <meta name="author" content="Monica Beatriz Rogel Quiroga">
+    <title>Desarrollo-web - HTML5 | Monica Rogel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="icono1.jpeg" type="image/jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos adicionales para el feedback */
+        .form-feedback {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        .success-message {
+            background-color: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 15px;
+        }
+        
+        .error-message {
+            background-color: #ffebee;
+            border-left: 4px solid #f44336;
+            padding: 15px;
+        }
+        
+        .reset-btn {
+            background-color: #757575;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .reset-btn:hover {
+            background-color: #616161;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .form-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body>
+    <!-- Cabecera principal -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="profile-header">
+                <!-- Imagen de perfil local -->
+                <img src="Perfil1.jpeg" alt="Foto de perfil de Monica Beatriz Rogel Quiroga" class="profile-img" width="150" height="150">
+                <div class="profile-info">
+                    <h1>Monica Beatriz Rogel Quiroga</h1>
+                    <p class="subtitle">
+                        <strong>Asignatura de Desarrollo de Aplicaciones Web</strong>
+                    </p>
+                    <p class="course-info">
+                        <em>Tarea Semana 03: HTML5 Etiquetas Básicas, Estructura y Semántica</em>
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Barra de navegación fija -->
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="#perfil" class="nav-link active">Perfil</a></li>
+                    <li><a href="#listas" class="nav-link">Listas</a></li>
+                    <li><a href="#multimedia" class="nav-link">Multimedia</a></li>
+                    <li><a href="#tabla" class="nav-link">Tabla</a></li>
+                    <li><a href="#formulario" class="nav-link">Formulario</a></li>
+                    <li><a href="#enlaces" class="nav-link">Enlaces</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+        <!-- Sección de perfil -->
+        <section id="perfil" class="content-section">
+            <article class="profile-card">
+                <h2 class="section-title">Perfil Académico</h2>
+                <div class="profile-content">
+                    <div class="profile-image-container">
+                        <!-- Imagen principal -->
+                        <img src="Perfil.jpeg" alt="Foto de perfil Monica Beatriz Rogel Quiroga" class="profile-small-img">
+
+                        <div class="image-caption">Especialidad de Tecnologías de la Información</div>
+                    </div>
+                    <div class="profile-text">
+                        <h3>Sobre Mí</h3>
+                        <p>
+                            Soy estudiante activa en la carrera de <strong>Tecnologías de la Información</strong> 
+                            me ecuentro cursando el nivel IV.
+                        </p>
+                        <p>
+                            Esta tarea demuestra el uso correcto de 
+                            <strong>etiquetas semánticas de HTML5</strong> para la semana 3.
+                        </p>
+                        <h3>Información Académica</h3>
+                        <ul class="info-list">
+                            <li><strong>Universidad:</strong> Universidad Estatal Amazónica</li>
+                            <li><strong>Carrera:</strong> Tecnologías de la Información</li>
+                            <li><strong>Asignatura:</strong> Desarrollo de Aplicaciones Web</li>
+                            <li><strong>Nivel:</strong> IV</li>
+                            <li><strong>Semana:</strong> 03</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- Sección de listas -->
+        <section id="listas" class="content-section">
+            <h2 class="section-title">Ejemplos de Listas en HTML5</h2>
+            
+            <div class="lists-container">
+                <article class="list-card">
+                    <h3>Lista Ordenada - Tecnologías Web</h3>
+                    <p>Progresión recomendada para aprender desarrollo web:</p>
+                    <ol class="ordered-list">
+                        <li><strong>HTML5</strong> - Estructura y semántica web</li>
+                        <li><strong>CSS3</strong> - Estilos y diseño responsivo</li>
+                        <li><strong>JavaScript</strong> - Interactividad y lógica</li>
+                        <li><strong>Git & GitHub</strong> - Control de versiones</li>
+                        <li><strong>Bases de Datos</strong> - MySQL, MongoDB</li>
+                    </ol>
+                </article>
+                
+                <article class="list-card">
+                    <h3>Lista Desordenada - Herramientas</h3>
+                    <p>Herramientas esenciales para desarrollo web:</p>
+                    <ul class="unordered-list">
+                        <li><em>Visual Studio Code</em> - Editor de código</li>
+                        <li><em>Git</em> - Control de versiones</li>
+                        <li><em>Chrome DevTools</em> - Depuración</li>
+                        <li><em>Figma</em> - Diseño de interfaces</li>
+                        <li><em>Postman</em> - Testing de APIs</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección de multimedia -->
+        <section id="multimedia" class="content-section">
+            <h2 class="section-title">Contenido Multimedia</h2>
+            
+            <div class="media-container">
+                <article class="media-card">
+                    <h3>Desarrollo Web</h3>
+                    <p>Construcción de páginas y aplicaciones accesibles desde un navegador.</p>
+                    <div class="image-wrapper">
+                        <img src="Desarrollo-web.png" 
+                             alt="Monica Beatriz Rogel Quiroga - Asignatura de Desarrollo Web" 
+                             class="styled-image"
+                             width="300">
+                    </div>
+                </article>
+                
+                <article class="media-card">
+                    <h3>Video de YouTube</h3>
+                    <p>Video tutorial HTML5: etiquetas básicas, estructura de documentos:</p>
+                    
+                    <!-- Video embebido de YouTube -->
+                    <div class="video-container">
+                        <div class="video-wrapper">
+                            <iframe 
+                                width="100%" 
+                                height="315" 
+                                src="https://www.youtube.com/embed/wx92etmlHtc" 
+                                title="Video HTML5: etiquetas básicas, estructura de documentos" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="video-details">
+                            <h4>Detalles del Video</h4>
+                            <ul>
+                                <li><strong>Título:</strong> HTML5: etiquetas básicas, estructura de documentos</li>
+                                <li><strong>Plataforma:</strong> YouTube</li>
+                                <li><strong>Enlace:</strong> <a href="https://www.youtube.com/watch?v=wx92etmlHtc&t=2s" target="_blank">Ver en YouTube</a></li>
+                                <li><strong>Duración:</strong> 2 minutos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección de tabla -->
+        <section id="tabla" class="content-section">
+            <h2 class="section-title">Tabla de Tecnologías Web</h2>
+            
+            <article class="table-article">
+                <p>Comparativa de tecnologías utilizadas en desarrollo web:</p>
+                
+                <div class="table-responsive">
+                    <table class="tech-table">
+                        <thead>
+                            <tr>
+                                <th>Tecnología</th>
+                                <th>Propósito</th>
+                                <th>Dificultad</th>
+                                <th>Aplicación</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>HTML5</strong></td>
+                                <td>Estructura web</td>
+                                <td>Básico</td>
+                                <td>Frontend</td>
+                            </tr>
+                            <tr>
+                                <td><strong>CSS3</strong></td>
+                                <td>Estilos y diseño</td>
+                                <td>Intermedio</td>
+                                <td>Frontend</td>
+                            </tr>
+                            <tr>
+                                <td><strong>JavaScript</strong></td>
+                                <td>Interactividad</td>
+                                <td>Intermedio-Avanzado</td>
+                                <td>Full Stack</td>
+                            </tr>
+                            <tr>
+                                <td><strong>PHP</strong></td>
+                                <td>Backend</td>
+                                <td>Intermedio</td>
+                                <td>Backend</td>
+                            </tr>
+                            <tr>
+                                <td><strong>MySQL</strong></td>
+                                <td>Base de datos</td>
+                                <td>Intermedio</td>
+                                <td>Backend</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+        </section>
+
+        <!-- Sección de formulario -->
+        <section id="formulario" class="content-section">
+            <h2 class="section-title">Formulario de Contacto</h2>
+            
+            <article class="form-article">
+                <p>Complete el formulario para contactarse:</p>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">
+                            <span class="required">*</span> Nombre completo:
+                        </label>
+                        <input type="text" 
+                               id="nombre" 
+                               name="nombre" 
+                               placeholder="Ej: Monyk Royel"
+                               required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">
+                            <span class="required">*</span> Correo electrónico:
+                        </label>
+                        <input type="email" 
+                               id="email" 
+                               name="email" 
+                               placeholder="ejemplo@gmail.com"
+                               required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telefono">
+                            Teléfono (opcional):
+                        </label>
+                        <input type="tel" 
+                               id="telefono" 
+                               name="telefono" 
+                               placeholder="+593 XX XXX XXXX">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mensaje">
+                            <span class="required">*</span> Mensaje:
+                        </label>
+                        <textarea id="mensaje" 
+                                  name="mensaje" 
+                                  placeholder="Escriba su mensaje aquí..."
+                                  rows="4"
+                                  required></textarea>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="newsletter" name="newsletter" checked>
+                        <label for="newsletter">
+                            Deseo recibir información académica
+                        </label>
+                    </div>
+                    
+                    <div class="form-buttons">
+                        <button type="submit" class="submit-btn">
+                            Enviar Mensaje
+                        </button>
+                        <button type="button" class="reset-btn" id="clearFormBtn">
+                            Limpiar Todo
+                        </button>
+                    </div>
+                </form>
+                
+                <div id="formFeedback" class="form-feedback"></div>
+            </article>
+        </section>
+
+        <!-- Sección de enlaces -->
+        <section id="enlaces" class="content-section">
+            <h2 class="section-title">Enlaces y Recursos</h2>
+            
+            <article class="links-article">
+                <div class="links-grid">
+                    <div class="link-card">
+                        <h3>Repositorio GitHub</h3>
+                        <p>Acceso al código fuente del proyecto:</p>
+                        <a href="https://github.com/MonikaRogel/DESARROLLO-DE-APLICACIONES-WEB/tree/main/PARCIAL%20I/SEMANA%203" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="external-link">
+                            Ver repositorio SEMANA 3 en GitHub
+                        </a>
+                        <p class="link-description">Contiene todos los archivos del proyecto actual.</p>
+                    </div>
+                    
+                    <div class="link-card">
+                        <h3>Repositorio Anterior</h3>
+                        <p>Proyecto de la semana anterior:</p>
+                        <a href="https://github.com/MonikaRogel/DESARROLLO-DE-APLICACIONES-WEB/blob/7f1e601de77e53dad9c633999dafd1e2105c9bec/PARCIAL%20I/SEMANA%202/index.html" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="external-link">
+                            Ver repositorio SEMANA 2 en GitHub
+                        </a>
+                        <p class="link-description">Tarea anterior de la semana 2.</p>
+                    </div>
+                    
+                    <div class="link-card">
+                        <h3>Documentación</h3>
+                        <p>Recursos oficiales de donde se tomo la información:</p>
+                        <a href="https://developer.mozilla.org/es/docs/Web/HTML" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="external-link">
+                            MDN Web Docs - HTML
+                        </a>
+                        <br>
+                        <a href="https://www.w3schools.com/html/" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="external-link">
+                            W3Schools - HTML Tutorial
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Información de la tarea</h4>
+                <p><strong>Estudiante:</strong> Monica Beatriz Rogel Quiroga</p>
+                <p><strong>Asignatura:</strong> Desarrollo de Aplicaciones Web</p>
+                <p><strong>Nivel:</strong> IV</p>
+                <p><strong>Semana:</strong> 03</p>
+            </div>
+                      
+            <div class="footer-section">
+                <h4>Fechas</h4>
+                <p><strong>Semana:</strong> 03</p>
+                <p><strong>Del:</strong> 14 de Diciembre 2025</p>                
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2025 - <strong>Monica Beatriz Rogel Quiroga</strong>. Tarea Semana 3.</p>
+            <a href="#top" class="back-to-top">Volver arriba</a>
+        </div>
+    </footer>
+
+    <!-- Script para funcionalidad -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Validación del formulario
+            const contactForm = document.getElementById('contactForm');
+            const formFeedback = document.getElementById('formFeedback');
+            const clearFormBtn = document.getElementById('clearFormBtn');
+            
+            // Función para mostrar mensaje de éxito
+            function showSuccessMessage(nombre) {
+                formFeedback.innerHTML = `
+                    <div class="success-message">
+                        <h4>¡Formulario enviado!</h4>
+                        <p>Gracias <strong>${nombre}</strong>. Tu mensaje ha sido recibido.</p>
+                    </div>
+                `;
+                formFeedback.style.display = 'block';
+            }
+            
+            // Función para mostrar mensaje de error
+            function showErrorMessage() {
+                formFeedback.innerHTML = `
+                    <div class="error-message">
+                        <h4>Error</h4>
+                        <p>Por favor completa los campos requeridos.</p>
+                    </div>
+                `;
+                formFeedback.style.display = 'block';
+            }
+            
+            // Función para limpiar todo (formulario y mensaje)
+            function clearEverything() {
+                contactForm.reset();
+                formFeedback.innerHTML = '';
+                formFeedback.style.display = 'none';
+            }
+            
+            if (contactForm) {
+                // Evento de envío del formulario
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const nombre = document.getElementById('nombre').value.trim();
+                    const email = document.getElementById('email').value.trim();
+                    
+                    if (nombre && email) {
+                        showSuccessMessage(nombre);
+                        // Solo reseteamos el formulario, no el mensaje
+                        contactForm.reset();
+                    } else {
+                        showErrorMessage();
+                    }
+                });
+                
+                // Evento para limpiar todo
+                if (clearFormBtn) {
+                    clearFormBtn.addEventListener('click', function() {
+                        clearEverything();
+                    });
+                }
+            }
+            
+            // Navegación suave
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    if (this.getAttribute('href') === '#top') {
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                        return;
+                    }
+                    
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Ocultar mensaje cuando el usuario empiece a escribir
+            const formInputs = document.querySelectorAll('#contactForm input, #contactForm textarea');
+            formInputs.forEach(input => {
+                input.addEventListener('input', function() {
+                    formFeedback.style.display = 'none';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
