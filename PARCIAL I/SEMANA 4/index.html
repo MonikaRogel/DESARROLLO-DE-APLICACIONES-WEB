@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo Web - CSS3 y Bootstrap</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Encabezado y Navegación -->
+    <header>
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <span class="fw-bold">DevWeb</span>
+                    <span class="badge bg-warning ms-2">CSS3 + Bootstrap</span>
+                </a>
+                <button class="navbar-toggler" 
+                        type="button" 
+                        data-bs-toggle="collapse" 
+                        data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" 
+                        aria-expanded="false" 
+                        aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#" aria-current="page">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="container mt-5 pt-4">
+        <!-- Sección Hero -->
+        <section class="text-center py-5 mb-4">
+            <h1 class="display-5 fw-bold mb-3">Desarrollo de Aplicaciones Web</h1>
+            <p class="lead mb-4">Implementando las mejores prácticas con CSS3 avanzado y Bootstrap 5</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#servicios" class="btn btn-custom btn-lg">Ver Servicios</a>
+                <a href="#contacto" class="btn btn-outline-custom btn-lg">Contactar</a>
+            </div>
+        </section>
+
+        <!-- Sección de Servicios -->
+        <section id="servicios" class="mb-5">
+            <h2 class="text-center mb-4">Nuestros Servicios</h2>
+            <div class="row">
+                <!-- Tarjeta 1 - CSS3 -->
+                <article class="col-md-4 mb-4">
+                    <div class="card h-100 shadow border-0">
+                        <img src="assets/imagen1.jpeg" 
+                             class="card-img-top img-fluid" 
+                             alt="Ejemplo de diseño web moderno con CSS3 mostrando gradientes y animaciones">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h4">CSS3 Avanzado</h3>
+                            <p class="card-text flex-grow-1">Utilizamos las últimas características de CSS3: animaciones, transiciones, Flexbox, Grid Layout y diseño responsivo con media queries.</p>
+                            <button class="btn btn-custom align-self-start" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#modalCss3">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Tarjeta 2 - Responsive -->
+                <article class="col-md-4 mb-4">
+                    <div class="card h-100 shadow border-0">
+                        <img src="assets/imagen2.jpeg"
+                             class="card-img-top img-fluid" 
+                             alt="Diseño responsivo mostrando cómo un sitio web se adapta a diferentes dispositivos">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h4">Diseño Responsivo</h3>
+                            <p class="card-text flex-grow-1">Aseguramos que tu sitio web se vea perfecto en móviles, tablets y escritorios mediante técnicas de responsive design y testing cross-device.</p>
+                            <button class="btn btn-custom align-self-start" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#modalResponsive">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Tarjeta 3 - Bootstrap -->
+                <article class="col-md-4 mb-4">
+                    <div class="card h-100 shadow border-0">
+                        <img src="assets/imagen3.jpeg" 
+                             class="card-img-top img-fluid" 
+                             alt="Interfaz de usuario creada con Bootstrap 5 mostrando componentes y grid system">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h4">Bootstrap 5</h3>
+                            <p class="card-text flex-grow-1">Implementamos el framework más popular para desarrollo rápido, consistente y accesible con componentes predefinidos y sistema de grid.</p>
+                            <button class="btn btn-custom align-self-start" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#modalBootstrap">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto -->
+        <section id="contacto" class="mb-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow border-0">
+                        <div class="card-body p-4 p-md-5">
+                            <h2 class="text-center mb-4">Formulario de Contacto</h2>
+                            <form id="contactForm" novalidate>
+                                <div class="mb-3">
+                                    <label for="nombre" class="form-label">Nombre completo *</label>
+                                    <input type="text" class="form-control" id="nombre" required>
+                                    <div class="invalid-feedback">
+                                        Por favor, ingresa tu nombre.
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Correo electrónico *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                    <div class="invalid-feedback">
+                                        Por favor, ingresa un email válido.
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="comentarios" class="form-label">Comentarios *</label>
+                                    <textarea class="form-control" id="comentarios" rows="4" required></textarea>
+                                    <div class="invalid-feedback">
+                                        Por favor, escribe tu mensaje.
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-custom btn-lg px-4">
+                                        <span class="spinner-border spinner-border-sm d-none" role="status"></span>
+                                        Enviar mensaje
+                                    </button>
+                                </div>
+                            </form>
+                            
+                            <!-- Mensaje de éxito (oculto inicialmente) -->
+                            <div class="alert alert-success mt-4 d-none" id="successMessage" role="alert">
+                                <h4 class="alert-heading">¡Mensaje enviado!</h4>
+                                <p>Gracias por contactarnos. Te responderemos en un plazo de 24-48 horas.</p>
+                                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Collapse/FAQ -->
+        <section class="mb-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="text-center mb-4">Preguntas Frecuentes</h2>
+                    
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" 
+                                        type="button" 
+                                        data-bs-toggle="collapse" 
+                                        data-bs-target="#faq1"
+                                        aria-expanded="true" 
+                                        aria-controls="faq1">
+                                    ¿Qué ventajas tiene usar CSS3 puro vs Bootstrap?
+                                </button>
+                            </h3>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <p><strong>CSS3 puro</strong> ofrece total control y personalización, es más ligero y te permite aprender los fundamentos del diseño web. Es ideal para proyectos únicos o cuando necesitas un diseño completamente personalizado.</p>
+                                    <p><strong>Bootstrap</strong> acelera el desarrollo, garantiza consistencia cross-browser y facilita el diseño responsivo. Es perfecto para prototipos rápidos, aplicaciones internas o cuando la consistencia es prioridad sobre la personalización.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" 
+                                        type="button" 
+                                        data-bs-toggle="collapse" 
+                                        data-bs-target="#faq2"
+                                        aria-expanded="false" 
+                                        aria-controls="faq2">
+                                    ¿Cómo aseguran la compatibilidad con dispositivos móviles?
+                                </button>
+                            </h3>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <p>Implementamos un enfoque <em>mobile-first</em> utilizando:</p>
+                                    <ul>
+                                        <li><strong>Media Queries</strong> de CSS3 para diferentes breakpoints</li>
+                                        <li><strong>Imágenes responsivas</strong> con <code>srcset</code> y <code>picture</code></li>
+                                        <li><strong>Grid System</strong> de Bootstrap 5</li>
+                                        <li><strong>Testing</strong> en dispositivos reales y emuladores</li>
+                                        <li><strong>Touch-friendly</strong> interfaces con tamaños de tap apropiados</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="footer py-5 bg-dark text-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">DevWeb Studio</h5>
+                    <p class="mb-3">Especialistas en desarrollo web moderno con enfoque en buenas prácticas, accesibilidad y rendimiento.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-light me-3" aria-label="GitHub">
+                            <i class="bi bi-github"></i>
+                        </a>
+                        <a href="#" class="text-light me-3" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="#" class="text-light" aria-label="Twitter">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#" class="text-light text-decoration-none">Inicio</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#servicios" class="text-light text-decoration-none">Servicios</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#contacto" class="text-light text-decoration-none">Contacto</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-light text-decoration-none">Blog</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="fw-bold">Información</h5>
+                    <address class="mb-3">
+                        <i class="bi bi-geo-alt me-2"></i>Amazonía, Ecuador<br>
+                        <i class="bi bi-envelope me-2"></i>info@devwebstudio.com<br>
+                        <i class="bi bi-phone me-2"></i>+593 99 999 9999
+                    </address>
+                    <div class="mb-3">
+                        <small class="text-muted">Horario: Lunes a Viernes 9:00 - 18:00</small>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="bg-light my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 DevWeb Studio. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-light text-decoration-none me-3">Política de privacidad</a>
+                    <a href="#" class="text-light text-decoration-none">Términos de servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Bootstrap Icons (añadir en head si no está) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <!-- Script Mejorado -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contactForm');
+            const successMessage = document.getElementById('successMessage');
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const spinner = submitBtn.querySelector('.spinner-border');
+            
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Validación básica
+                if (!contactForm.checkValidity()) {
+                    e.stopPropagation();
+                    contactForm.classList.add('was-validated');
+                    return;
+                }
+                
+                // Simular envío
+                submitBtn.disabled = true;
+                spinner.classList.remove('d-none');
+                
+                setTimeout(() => {
+                    // Mostrar mensaje de éxito
+                    successMessage.classList.remove('d-none');
+                    
+                    // Scroll suave al mensaje
+                    successMessage.scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Resetear formulario
+                    contactForm.reset();
+                    contactForm.classList.remove('was-validated');
+                    
+                    // Restaurar botón
+                    submitBtn.disabled = false;
+                    spinner.classList.add('d-none');
+                    
+                    // Ocultar mensaje después de 8 segundos
+                    setTimeout(() => {
+                        successMessage.classList.add('d-none');
+                    }, 8000);
+                }, 1500);
+            });
+            
+            // Validación en tiempo real
+            contactForm.querySelectorAll('input, textarea').forEach(input => {
+                input.addEventListener('input', function() {
+                    if (this.checkValidity()) {
+                        this.classList.remove('is-invalid');
+                        this.classList.add('is-valid');
+                    } else {
+                        this.classList.remove('is-valid');
+                        this.classList.add('is-invalid');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
